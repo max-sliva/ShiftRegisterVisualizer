@@ -233,8 +233,8 @@ fun BinaryPickerDropdown(isRegisterOpened: Boolean, bitValue: MutableState<Int>,
                     expanded = !expanded
                 }
         )
-        DropdownMenu( //todo сделать, чтобы не работало, если кнопка "Послать\n 1 бит" не активна
-            expanded = expanded,
+        DropdownMenu(
+            expanded = if (isRegisterOpened) expanded else false,
             onDismissRequest = { expanded = false }
         ) {
             DropdownMenuItem(
