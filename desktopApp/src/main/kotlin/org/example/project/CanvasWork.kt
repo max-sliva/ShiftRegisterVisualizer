@@ -196,7 +196,7 @@ fun ShiftWorkArea(bitArray: MutableList<Boolean>, ledArray: MutableList<Boolean>
     }
 }
 
-@OptIn(ExperimentalFoundationApi::class)
+//@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun BinaryPickerDropdown(isRegisterOpened: Boolean, bitValue: MutableState<Int>, curStep: MutableState<Int?>) {
 //    var value by remember { mutableStateOf(0) }

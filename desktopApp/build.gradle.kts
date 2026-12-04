@@ -19,6 +19,7 @@ dependencies {
 //    implementation("dev.snipme:kodeview:0.9.0")
 //    implementation("dev.snipme:highlights:1.1.0")
     implementation("com.gallatinapps.syntaxmp:syntaxmp:0.3.0")
+    implementation(libs.androidx.material3.desktop)
 //    implementation("com.github.komodgn.compose-codeview:compose:0.5.0")
 //    implementation("com.github.komodgn.compose-codeview:core:0.5.0")
 //    implementation("com.github.User:Repo:Tag")
