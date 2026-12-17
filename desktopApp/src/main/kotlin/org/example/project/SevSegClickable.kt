@@ -28,8 +28,8 @@ private const val SEG_E = 1 shl 4
 private const val SEG_F = 1 shl 5
 private const val SEG_G = 1 shl 6
 
-private const val DIGIT_ZERO  = SEG_A or SEG_B or SEG_C or SEG_D or SEG_E or SEG_F
-private const val DIGIT_EIGHT = DIGIT_ZERO or SEG_G
+const val DIGIT_ZERO  = SEG_A or SEG_B or SEG_C or SEG_D or SEG_E or SEG_F
+const val DIGIT_EIGHT = DIGIT_ZERO or SEG_G
 
 private class Segment(val flag: Int, val vertices: List<Offset>) {
     val path: Path = Path().apply {

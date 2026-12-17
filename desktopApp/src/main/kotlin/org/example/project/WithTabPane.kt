@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.PrimaryTabRow
@@ -59,7 +58,7 @@ fun main() = singleWindowApplication {
             tabs = listOf(
                 TabItem("Сдвиговый регистр") {
 //                    Text("This is the Text tab pane.")
-                    ResizableSplitWindow()
+                    ResizableSplitWindowForShiftReg()
                 },
                 TabItem("Семисегментный модуль") {
                     var text by remember { mutableStateOf("") }

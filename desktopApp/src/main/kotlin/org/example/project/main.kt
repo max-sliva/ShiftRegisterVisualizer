@@ -46,7 +46,7 @@ private fun Modifier.cursorForHorizontalResize(): Modifier =
 
 @OptIn(ExperimentalSplitPaneApi::class)
 @Composable
-fun ResizableSplitWindow() {
+fun ResizableSplitWindowForShiftReg() {
     val splitterState = rememberSplitPaneState()
     val bitArray = mutableListOf<Boolean>()
     val ledArray = mutableListOf<Boolean>()
@@ -158,6 +158,6 @@ fun main() = application {
     ) {
 //        App()
 //        MainWindow()// { /*println("Closed") */}
-        ResizableSplitWindow()
+        ResizableSplitWindowForShiftReg()
     }
 }
